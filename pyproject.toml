@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logitech-mouse-linux"
+version = "0.1.0"
+description = "Linux userspace driver for Logitech HID++ 2.0 mice (G Pro X 2 SE, etc.)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Gabriel", email = "gabriel@example.com"}]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "pydbus>=0.6.0",
+    "pygobject>=3.42.0",
+]
+
+[project.scripts]
+hidpp-dpi = "mouse.hidpp_dpi:main"
+hidpp-daemon = "mouse.daemon.hidpp_daemon:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mouse*"]
