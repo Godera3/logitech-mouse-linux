@@ -13,6 +13,10 @@ Linux userspace driver and control tools for Logitech G Pro X 2 SE (and compatib
 - **Systemd Integration** — User service with auto-start via D-Bus activation
 - **udev Rules** — Persistent device permissions (plugdev group, 0660)
 
+## Cinnamon Applet
+
+`applet/logitech-battery@Godera3/` — panel applet showing mouse battery level. Copy to `~/.local/share/cinnamon/applets/` and enable in Cinnamon settings. Requires the D-Bus daemon running.
+
 ## Hardware Support
 
 | Device | VID:PID | Receiver | Status |
